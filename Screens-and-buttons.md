@@ -7,7 +7,7 @@ every skin.
 
 ### Page of the day
 
-<img src="https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/skin-atlas.png" alt="The page of the day in the atlas skin" width="400">
+<img src="https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/skin-atlas.webp" alt="The page of the day in the atlas skin" width="400">
 
 The resting screen. Depending on the skin it shows:
 
@@ -132,15 +132,15 @@ keeps the current skin and the select jumps back.
 
 | Skin | | Character |
 |---|---|---|
-| `atlas` | <img src="https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/skin-atlas.png" alt="atlas skin" width="200"> | The flagship, designed on the panel itself. 16-grey page of the day and forecast, greys carrying the hierarchy (the "now" band, the day track), the clock ticking on white; conversation and timer in pure black and white. Inter Tight and Inter. |
-| `paper` | <img src="https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/skin-paper.png" alt="paper skin" width="200"> | Warm and editorial, like an e-book reader: Literata serif, Atkinson Hyperlegible labels, thin rounded frames, one negative card. |
-| `swiss` | <img src="https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/skin-swiss.png" alt="swiss skin" width="200"> | Strict grid, huge Inter Tight numerals, thick rules, no icons, one black block per screen. |
-| `instrument` | <img src="https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/skin-instrument.png" alt="instrument skin" width="200"> | A measuring device: IBM Plex Mono, numbered fields, scales, a dot grid, a label for every number. |
-| `tiles` | <img src="https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/skin-tiles.png" alt="tiles skin" width="200"> | Rounded tiles in several greys, big friendly Manrope numbers, pill buttons. Uses the greys the most. |
-| `poster` | <img src="https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/skin-poster.png" alt="poster skin" width="200"> | Poster geometry: the clock in a big black circle, quarter circles, black bars. Archivo Black and Archivo. |
-| `dial` | <img src="https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/skin-dial.png" alt="dial skin" width="200"> | Like a good watch: an analogue dial with hands, a date window, sub-dials for weather and timer, tomorrow as a 24-hour dial. Barlow. |
-| `pixel` | <img src="https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/skin-pixel.png" alt="pixel skin" width="200"> | A retro handheld console: pixel fonts (Press Start 2P, VT323), double-framed windows, pixel icons, time bars like a health bar. |
-| `quiet` | <img src="https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/skin-quiet.png" alt="quiet skin" width="200"> | Almost empty: one big thing, the rest whispered in grey, no frames, no icons. Instrument Serif and Instrument Sans. |
+| `atlas` | <img src="https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/skin-atlas.webp" alt="atlas skin" width="200"> | The flagship, designed on the panel itself. 16-grey page of the day and forecast, greys carrying the hierarchy (the "now" band, the day track), the clock ticking on white; conversation and timer in pure black and white. Inter Tight and Inter. |
+| `paper` | <img src="https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/skin-paper.webp" alt="paper skin" width="200"> | Warm and editorial, like an e-book reader: Literata serif, Atkinson Hyperlegible labels, thin rounded frames, one negative card. |
+| `swiss` | <img src="https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/skin-swiss.webp" alt="swiss skin" width="200"> | Strict grid, huge Inter Tight numerals, thick rules, no icons, one black block per screen. |
+| `instrument` | <img src="https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/skin-instrument.webp" alt="instrument skin" width="200"> | A measuring device: IBM Plex Mono, numbered fields, scales, a dot grid, a label for every number. |
+| `tiles` | <img src="https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/skin-tiles.webp" alt="tiles skin" width="200"> | Rounded tiles in several greys, big friendly Manrope numbers, pill buttons. Uses the greys the most. |
+| `poster` | <img src="https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/skin-poster.webp" alt="poster skin" width="200"> | Poster geometry: the clock in a big black circle, quarter circles, black bars. Archivo Black and Archivo. |
+| `dial` | <img src="https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/skin-dial.webp" alt="dial skin" width="200"> | Like a good watch: an analogue dial with hands, a date window, sub-dials for weather and timer, tomorrow as a 24-hour dial. Barlow. |
+| `pixel` | <img src="https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/skin-pixel.webp" alt="pixel skin" width="200"> | A retro handheld console: pixel fonts (Press Start 2P, VT323), double-framed windows, pixel icons, time bars like a health bar. |
+| `quiet` | <img src="https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/skin-quiet.webp" alt="quiet skin" width="200"> | Almost empty: one big thing, the rest whispered in grey, no frames, no icons. Instrument Serif and Instrument Sans. |
 
 ## Languages
 
