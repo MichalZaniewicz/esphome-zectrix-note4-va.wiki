@@ -1,5 +1,3 @@
-# Blueprints
-
 The device only draws. Home Assistant decides what is worth showing and pushes
 it with a few device actions. Four blueprints in
 [`blueprints/automation/`](https://github.com/MichalZaniewicz/esphome-zectrix-note4-va/tree/main/blueprints/automation) do that for you: import the

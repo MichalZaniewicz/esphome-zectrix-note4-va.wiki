@@ -1,5 +1,3 @@
-# Installation
-
 This page takes you from a Note 4 in its box to a voice assistant in Home
 Assistant. Expect the first build to take a while: ESPHome downloads the
 toolchain, the fonts of every skin you keep, and the audio components.
@@ -8,7 +6,7 @@ toolchain, the fonts of every skin you keep, and the audio components.
 
 | | |
 |---|---|
-| Device | A Zectrix Note 4 (ESP32-S3 with 16 MB flash and 8 MB octal PSRAM). See [HARDWARE.md](Hardware-Notes). |
+| Device | A Zectrix Note 4 (ESP32-S3 with 16 MB flash and 8 MB octal PSRAM). See [HARDWARE.md](Hardware-notes). |
 | Cable | A USB-C cable that carries data, not only power. |
 | ESPHome | 2026.7.0 or newer (the core's `min_version`), as the ESPHome Device Builder add-on in Home Assistant or the `esphome` command line. |
 | Home Assistant | With the ESPHome integration and an Assist pipeline (speech-to-text, a conversation agent, text-to-speech). |
@@ -35,7 +33,7 @@ The read takes a few minutes. Keep the file somewhere safe; to restore it later:
 esptool --chip esp32s3 --port <PORT> write_flash 0 note4-factory.bin
 ```
 
-[HARDWARE.md](Hardware-Notes#what-the-community-firmware-already-found) has notes on
+[HARDWARE.md](Hardware-notes#what-the-community-firmware-already-found) has notes on
 the factory flash layout.
 
 ## The config files
@@ -75,7 +73,7 @@ These are already in `note4-va.yaml`:
 |---|---|---|
 | `name` | `note4-va` | The ESPHome device name. Changing it later re-creates every entity in Home Assistant. The blueprints need it with dashes turned into underscores (`note4_va`). |
 | `friendly_name` | `Note 4 Voice` | The name Home Assistant shows; entity ids are built from it (`switch.note_4_voice_battery_saver`). |
-| `skin` | `swiss` | The look the device boots with: `atlas`, `paper`, `swiss`, `instrument`, `tiles`, `poster`, `dial`, `pixel` or `quiet`. You can switch it live later with the **Skin** select. See [Screens](Screens-and-Buttons#skins). |
+| `skin` | `swiss` | The look the device boots with: `atlas`, `paper`, `swiss`, `instrument`, `tiles`, `poster`, `dial`, `pixel` or `quiet`. You can switch it live later with the **Skin** select. See [Screens](Screens-and-buttons#skins). |
 | `room` | `Kitchen` | Shown on the page of the day. |
 | `language` | `en` | Language of everything drawn on the screen: `en`, `pl`, `de`, `nl`, `fr` or `es`. What the assistant hears and says is set by the Assist pipeline in Home Assistant. |
 | `weather_entity` | `weather.forecast_home` | Weather now on the page of the day: its state is the condition, its `temperature` attribute the temperature. |
@@ -154,7 +152,7 @@ first: otherwise ESPHome may reuse its cached copy of the package.
 What to expect the first time it starts:
 
 - The panel draws the page of the day in the skin you set. On battery, the
-  board stays on by itself; DOWN is the power key (see [Screens](Screens-and-Buttons#buttons)).
+  board stays on by itself; DOWN is the power key (see [Screens](Screens-and-buttons#buttons)).
 - Until Wi-Fi and Home Assistant are up, the status area says so (for example
   "NO WI-FI" or "NO HA", depending on the skin).
 - When Home Assistant connects for the first time after a boot, the wake word

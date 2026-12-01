@@ -1,5 +1,3 @@
-# Battery and power
-
 The Note 4 runs from a Li-ion cell and charges over USB-C. Out of the box the
 device always listens for its wake word, like any voice assistant, and that is
 what empties the battery. Two switches let it stop listening when that matters
@@ -101,7 +99,7 @@ own; the mark updates with the next one.
 | Entity | Sent |
 |---|---|
 | **Battery voltage** | Read every 30 s and smoothed; sent every 5 minutes, or at once on a jump of 0.05 V (USB plugged in or out). Every message wakes the radio. |
-| **Battery** (%) | Computed from the voltage with the vendor's curve (see [HARDWARE.md](Hardware-Notes#battery)); sent only when it changes. |
+| **Battery** (%) | Computed from the voltage with the vendor's curve (see [HARDWARE.md](Hardware-notes#battery)); sent only when it changes. |
 | **Charging**, **Charged** | The charger's two status lines, when they change. |
 
 To switch the device off on battery, hold DOWN for 3 seconds or press the

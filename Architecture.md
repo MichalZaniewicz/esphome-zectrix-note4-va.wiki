@@ -1,5 +1,3 @@
-# Architecture
-
 For contributors. This page describes how the firmware is put together, as the
 code shows it. The long comments in [`base/core.yaml`](https://github.com/MichalZaniewicz/esphome-zectrix-note4-va/blob/main/base/core.yaml) and
 the component sources say why things are the way they are; read them before
@@ -48,7 +46,7 @@ esphome compile ci/local.yaml
 | `micro_wake_word`, `voice_assistant` | Three wake words plus an internal "Stop" word; the pipeline handlers drive the conversation screens. |
 | `script` | Screen changes (`ui_*`), the listening policy, stop, press-to-talk. Every screen change goes through these, so the rules about which refresh to spend live in one place. |
 | `interval` | Listening policy (30 s), Home Assistant link (2 s), stop word (250 ms), waveform (200 ms), amplifier safety (30 s), deaf-device watchdog (10 s). |
-| Entities | Buttons, sensors, switches, selects, numbers (see [Screens](Screens-and-Buttons#settings-in-home-assistant)). |
+| Entities | Buttons, sensors, switches, selects, numbers (see [Screens](Screens-and-buttons#settings-in-home-assistant)). |
 
 ## The e-paper driver
 
@@ -150,7 +148,7 @@ scaling (and the tickless idle that light sleep needs).
 `Note4UI::set_light_sleep()` reconfigures power management with light sleep on
 or off; before turning it on it disables pin isolation during sleep for every
 GPIO, so the power latch holds. The core's `listen_policy` script decides when.
-See [Battery and power](Battery-and-Power).
+See [Battery and power](Battery-and-power).
 
 ## Skins
 
@@ -236,7 +234,7 @@ codec directly.
   2-channel bus with `use_stereo_aec_reference: true` and
   `reference_channel: right`, and `esp_aec` cancels the device's own voice from
   the microphone. That is what lets the wake word work while the device talks.
-  [HARDWARE.md](Hardware-Notes#audio-es8311-digital-feedback) has the details.
+  [HARDWARE.md](Hardware-notes#audio-es8311-digital-feedback) has the details.
 - **Rates.** The bus runs at 48 kHz (`audio_bus_rate`), the only rate confirmed
   working end to end on the device; the stack decimates the microphone to the
   16 kHz that `esp_aec`, the wake word and speech-to-text use.

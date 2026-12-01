@@ -1,5 +1,3 @@
-# Troubleshooting
-
 Start with the log: most problems say what they are there. See
 [Reading the logs](#reading-the-logs) at the end of this page.
 
@@ -41,7 +39,7 @@ Work down the list:
    does not listen on battery; with **Quiet at night** on, not during the night
    hours (23:00 to 6:00 by default). The page of the day then says "Press OK and
    ask". Press OK, or plug in USB, or turn the switch off. See
-   [Battery and power](Battery-and-Power).
+   [Battery and power](Battery-and-power).
 2. **Mute** switch on? It mutes the microphone.
 3. **Home Assistant connected?** See above.
 4. **Which wake word?** Only the one picked in Home Assistant's voice assistant
@@ -106,7 +104,7 @@ contrast and ghosting for speed.
 - **Home Assistant version.** The forecast and calendar blueprints need 2024.10
   or newer, the "Now" card and house blueprints 2025.8 or newer.
 - **Not on screen yet?** Some changes on the page of the day wait for the next
-  full refresh, up to 15 minutes (see [Battery and power](Battery-and-Power#how-often-the-e-paper-does-a-full-refresh)).
+  full refresh, up to 15 minutes (see [Battery and power](Battery-and-power#how-often-the-e-paper-does-a-full-refresh)).
   New forecast data is drawn at once only while the forecast page is up;
   elsewhere it appears with the next full refresh. The house page only joins
   UP/DOWN once it has data.

@@ -1,5 +1,3 @@
-# Screens and buttons
-
 The Note 4 shows one screen at a time. Most of the day that is the **page of
 the day**; a conversation takes over the screen while it runs; UP and DOWN step
 through a few more pages. The skin sets the look; the content is the same in
@@ -9,7 +7,7 @@ every skin.
 
 ### Page of the day
 
-![The page of the day in the atlas skin](https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/skin-atlas.png)
+<img src="https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/skin-atlas.png" alt="The page of the day in the atlas skin" width="400">
 
 The resting screen. Depending on the skin it shows:
 
@@ -24,14 +22,14 @@ The resting screen. Depending on the skin it shows:
 - the room name, the battery, and a mark when Wi-Fi or Home Assistant is
   missing;
 - how to start a conversation: `Say "Alexa"` while the wake word listens, or
-  "Press OK and ask" while it is off (see [Battery and power](Battery-and-Power)).
+  "Press OK and ask" while it is off (see [Battery and power](Battery-and-power)).
 
 The clock ticks with fast partial refreshes. An alarm on the "Now" card brings
 this page up from any other page, except during a conversation.
 
 ### Today's plan
 
-![Today's plan](https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/screen-agenda.png)
+<img src="https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/screen-agenda.png" alt="Today's plan" width="400">
 
 All-day items on top, then the timed events as a day view: blocks as tall as
 they last, on hour lines, with a line at "now". Overlapping events share the
@@ -39,7 +37,7 @@ width. On a day too busy for readable blocks, the page shows a list instead.
 
 ### Tomorrow's forecast
 
-![Tomorrow's forecast](https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/screen-forecast.png)
+<img src="https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/screen-forecast.png" alt="Tomorrow's forecast" width="400">
 
 High and low, the hourly temperature from 6:00 to 24:00, rain per hour and when
 it starts, wind, humidity, sunrise and sunset. Filled by the
@@ -47,7 +45,7 @@ it starts, wind, humidity, sunrise and sunset. Filled by the
 
 ### The house
 
-![The house page](https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/screen-home.png)
+<img src="https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/screen-home.png" alt="The house page" width="400">
 
 Up to eight cells, each with a pictogram, a label and a value. A cell that needs
 attention is inverted, and the header says "All fine" or names what needs
@@ -56,7 +54,7 @@ attention. This page only joins the UP/DOWN pages once the
 
 ### Timer
 
-![The timer screen](https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/screen-timer.png)
+<img src="https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/screen-timer.png" alt="The timer screen" width="400">
 
 Reachable with UP/DOWN while a voice timer runs, and shown by itself when a
 timer finishes. Ask the assistant for a timer ("set a timer for ten minutes"); the page
@@ -67,7 +65,7 @@ ringing** switch in Home Assistant. It stops by itself after 15 minutes.
 
 ### Night clock
 
-![The night clock](https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/screen-night.png)
+<img src="https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/screen-night.png" alt="The night clock" width="400">
 
 Between `night_start` and `night_end` (23:00 to 6:00 by default) a big quiet
 clock replaces the page of the day, with a line about tomorrow: the evening day
@@ -184,7 +182,7 @@ pipeline and the wake word.
 
 | Entity | Type | Default | What it does |
 |---|---|---|---|
-| **Battery saver** | switch | off | No wake word while on battery. See [Battery and power](Battery-and-Power). |
+| **Battery saver** | switch | off | No wake word while on battery. See [Battery and power](Battery-and-power). |
 | **Quiet at night** | switch | off | No wake word during the night hours. |
 | **Mute** | switch | off | Mutes the microphone, so nothing is heard and OK does not start a conversation. |
 | **Wake sound** | switch | on | A short beep when the wake word is heard. |
@@ -206,7 +204,7 @@ pipeline and the wake word.
 |---|---|---|
 | **Restart** | button | Reboots the device. |
 | **Power off** | button | Releases the power latch: switches off on battery, does nothing visible on USB. |
-| **Battery**, **Battery voltage** | sensors | See [Battery and power](Battery-and-Power#what-home-assistant-sees). |
+| **Battery**, **Battery voltage** | sensors | See [Battery and power](Battery-and-power#what-home-assistant-sees). |
 | **Charging**, **Charged** | binary sensors | The charger's two status lines. |
 | **Diag: full refresh (1-bit)**, **Diag: full refresh (16 grey)**, **Diag: partial refresh** | sensors | How long the last refresh of each kind took, in ms. |
 | **Wi-Fi signal**, **Diag: free heap**, **Diag: largest free block**, **Diag: loop time max**, **Diag: free PSRAM** | sensors | Disabled by default; enable them while measuring something. |

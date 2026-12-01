@@ -1,5 +1,3 @@
-# Zectrix Note 4 - hardware notes
-
 Everything here is what `base/core.yaml` assumes. The pin map is taken from
 Zectrix's own reference firmware (`components/zectrix_board/include/zectrix_board_config.h`
 and `zectrix_board.cc`), not from guesswork. It was written before the device
