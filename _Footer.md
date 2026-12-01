@@ -1,0 +1,1 @@
+These pages are a copy of [docs/](https://github.com/MichalZaniewicz/esphome-zectrix-note4-va/tree/main/docs) in the repository. To change something, open a pull request there; edits made here are overwritten.
