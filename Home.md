@@ -1,7 +1,7 @@
 <img src="https://raw.githubusercontent.com/MichalZaniewicz/esphome-zectrix-note4-va/main/docs/media/hero.webp" alt="The Zectrix Note 4 showing a typed answer" width="100%">
 
-Firmware for using the Zectrix Note 4 as a Home Assistant voice assistant. It
-is a work in progress, but everything these pages describe works on the device.
+Firmware for using the Zectrix Note 4 as a Home Assistant voice assistant.
+Everything these pages describe works on the device.
 
 | Page | What it covers |
 |---|---|
